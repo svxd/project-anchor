@@ -1,6 +1,6 @@
 import pytest
 
-from src.project_anchor.schemas import validate_required_columns
+from project_anchor.schemas import validate_required_columns
 
 
 def test_validate_required_columns_success() -> None:
